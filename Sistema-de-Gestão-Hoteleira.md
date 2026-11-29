@@ -17,13 +17,13 @@ A aplicação está dividida em cinco ficheiros Python:
 - [```quartos.py```](Quartos)
   - Responsável pela gestão dos quartos e pelo histórico de ocupação.
 
-- ```clientes.py```
+- [```clientes.py```](Clientes)
   - Responsável pelo registo e gestão dos clientes.
 
-- ```reservas.py```
+- [```reservas.py```](Reservas)
   - Responsável pela criação e gestão das reservas.
 
-- ```Funcionarios.py```
+- [```Funcionarios.py```](Funcionários)
   - Responsável pela gestão dos funcionários do hotel.
 
 Ficheiros utilizados para guardar os dados de forma persistente:
