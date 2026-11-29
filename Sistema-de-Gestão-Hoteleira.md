@@ -14,7 +14,7 @@ A aplicação está dividida em cinco ficheiros Python:
 - ```main.py``` (Principal)
   - Controla o menu principal e encaminha o utilizador para os diferentes módulos.
 
-- [```quartos.py```](Ficheiro quartos.py)
+- [```quartos.py```](Quartos)
   - Responsável pela gestão dos quartos e pelo histórico de ocupação.
 
 - ```clientes.py```
