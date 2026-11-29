@@ -53,3 +53,5 @@ O utilizador pode consultar as reservas segundo três critérios:
 A aplicação utiliza a biblioteca datetime, especificamente a classe date, para calcular automaticamente o número de dias da estadia.
 
 O cálculo é realizado através da diferença entre a data de check-out e a data de check-in.
+
+[Página principal](Main)
