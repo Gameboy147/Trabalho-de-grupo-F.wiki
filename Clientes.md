@@ -43,4 +43,4 @@ A aplicação dá três formas de consulta:
 
 Na edição, os campos deixados em branco mantêm os valores anteriores.
 
-[Página principal](Main)
+[Página principal](Home)
