@@ -49,4 +49,4 @@ O programa dá sete funções profissionais:
 - ```eliminar_funcionario()```: elimina um funcionário.
 - ```menu_funcionarios()```: apresenta o menu de gestão.
 
-[Página principal](Main)
+[Página principal](Home)
