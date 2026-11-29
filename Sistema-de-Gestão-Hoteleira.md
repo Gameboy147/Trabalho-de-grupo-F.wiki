@@ -11,7 +11,7 @@ O sistema foi desenvolvido através de vários módulos independentes, cada um r
 ## 2. Estrutura do projeto
 A aplicação está dividida em cinco ficheiros Python:
 
-- ```main.py``` (Principal)
+- [```main.py```](Main) (Principal)
   - Controla o menu principal e encaminha o utilizador para os diferentes módulos.
 
 - ```quartos.py```
