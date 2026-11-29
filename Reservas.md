@@ -54,4 +54,4 @@ A aplicação utiliza a biblioteca datetime, especificamente a classe date, para
 
 O cálculo é realizado através da diferença entre a data de check-out e a data de check-in.
 
-[Página principal](Main)
+[Página principal](Home)
