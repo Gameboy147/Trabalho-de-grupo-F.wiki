@@ -21,7 +21,7 @@ Cada dicionário contém os seguintes campos:
 
 ### Funcionalidades disponíveis
 
-Opção | Funcionalidade | Descrição
+|Opção | Funcionalidade | Descrição|
 |-- | -- | --|
 |1 | Visualizar quartos | Apresenta todos os quartos e respetivos detalhes.|
 |2 | Adicionar quarto | Regista um novo quarto no inventário.|
