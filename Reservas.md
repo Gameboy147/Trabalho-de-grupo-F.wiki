@@ -5,7 +5,7 @@ Este módulo permite criar, consultar, editar e remover as reservas efetuadas pe
 
 ### Estrutura de dados
 
-As reservas são armazenadas numa lista denominada dados_reservas.
+As reservas são armazenadas numa lista chamada ```dados_reservas```.
 Cada reserva é representada por uma lista com nove elementos:
 
 |Posição | Informação | Descrição|
