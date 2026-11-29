@@ -40,4 +40,4 @@ Cada dicionário contém os seguintes campos:
 - ```remover_quarto()```: remove um quarto.
 - ```menu_quartos()```: controla o menu de gestão de quartos.
 
-[Página principal](Main)
+[Página principal](Home)
