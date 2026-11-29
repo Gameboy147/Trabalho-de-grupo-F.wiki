@@ -39,3 +39,5 @@ Cada dicionário contém os seguintes campos:
 - ```ver_historico_quarto()```: consulta o histórico de ocupação.
 - ```remover_quarto()```: remove um quarto.
 - ```menu_quartos()```: controla o menu de gestão de quartos.
+
+[Página principal](Main)
